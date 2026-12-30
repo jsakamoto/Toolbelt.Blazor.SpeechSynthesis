@@ -10,6 +10,7 @@
     <Project Path="SampleSites/Web/SampleSite.Web.csproj" />
   </Folder>
   <Folder Name="/_Solution Items/">
+    <File Path=".github/workflows/actions.lock" />
     <File Path=".github/workflows/gh-pages.yml" />
   </Folder>
   <Project Path="Toolbelt.Blazor.SpeechSynthesis/Toolbelt.Blazor.SpeechSynthesis.csproj" />
